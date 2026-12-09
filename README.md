@@ -160,7 +160,8 @@ days above (`canvod.auxiliary.interpolation.interpolate_aux_day`) since
 canVODpy v1.1.0, which interpolates orbits with a polynomial of degree 10
 through the 11 nearest orbit epochs.
 It has one signal ID for every signal canvodpy knows of each satellite
-in these files, not only the signals the Rosalia receivers track.
+canvodpy knows, not only the signals the Rosalia receivers track;
+satellites without orbits in these files are NaN.
 
 ## Stripped RINEX v3.05
 
